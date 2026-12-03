@@ -92,6 +92,9 @@
   .price{margin-top:18px;padding:14px 16px;border:1px dashed var(--ink);border-radius:14px;max-width:360px;text-align:left;font-size:15px;line-height:1.45}
   .price b{display:block;font-size:17px;margin-bottom:2px}
   .price span{color:var(--muted)}
+  .app-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:20px}
+  .app-actions .btn{margin:0}
+  @media (min-width:820px){.app-actions{justify-content:flex-start}}
   .howto{margin-top:14px;max-width:360px;text-align:left;font-size:15px}
   .howto summary{cursor:pointer;font-weight:700}
   .howto ol{margin:8px 0 0 20px;color:var(--muted);line-height:1.5}
@@ -207,7 +210,7 @@
       <div class="txt reveal">
         <h1>Идеи, которые оживают</h1>
         <p>Я Andreos. С помощью ИИ превращаю идеи в игры, приложения, сайты и AI-агентов. Листай историю, ищи 3 спрятанных секрета, а в конце тебя ждёт игра с наградой.</p>
-        <a class="news" data-track="intro-app" href="#app"><b>Новинка</b> Приложение Andreos Play: все игры на Android в одном месте <i>→</i></a>
+        <a class="news" data-track="intro-app" href="#app"><b>Новинка</b> Andreos Play: игры на Android и iPhone <i>→</i></a>
         <div class="hint">включи звуки природы и листай вниз <i>↓</i></div>
       </div>
     </div>
@@ -397,15 +400,19 @@
       <div class="txt reveal">
         <div class="num">приложение · <span class="new">новинка</span></div>
         <h2>Все игры в одном приложении</h2>
-        <p>Andreos Play — пока для Android, скоро и для iOS: «Дорога в океан», «Бутербашня», «Кимчи-кафе», HackQuest и «Блок Флип». Скачай один раз и играй где угодно: игры работают даже без интернета, а сеть нужна только для обновлений. Держи серию дней и открывай 55 достижений.</p>
+        <p>Andreos Play доступен на Android и на iPhone через Safari. В обеих версиях есть «Дорога в океан», «Бутербашня», «Кимчи-кафе», HackQuest и «Ночной рейс». На Android также есть «Блок Флип» и 55 достижений. После первого запуска можно играть без интернета.</p>
         <ul class="svc">
           <li><svg class="ic"><use href="#i-shield"/></svg><span>Без рекламы, без регистрации и без сбора данных</span></li>
           <li><svg class="ic"><use href="#i-shield"/></svg><span>Не просит доступ к контактам, фото, камере и геолокации</span></li>
           <li><svg class="ic"><use href="#i-shield"/></svg><span>Открытый код на GitHub: любой может проверить, что внутри</span></li>
           <li><svg class="ic"><use href="#i-check"/></svg><span>Обновляется прямо из приложения</span></li>
         </ul>
-        <a class="btn" data-track="app-apk" href="https://github.com/AASolo/andreos-games/releases/latest/download/AndreosPlay.apk">Скачать для Android</a><a class="btn ghost" data-track="app-code" href="https://github.com/AASolo/andreos-games">Открытый код</a>
-        <details class="howto"><summary>Как установить за минуту</summary>
+        <div class="app-actions">
+          <a class="btn" data-track="app-apk" href="https://github.com/AASolo/andreos-games/releases/latest/download/AndreosPlay.apk">Скачать для Android</a>
+          <a class="btn" data-track="app-ios" href="https://aasolo.github.io/andreos-games-ios/">Открыть на iPhone</a>
+          <a class="btn ghost" data-track="app-code" href="https://github.com/AASolo/andreos-games">Код Android-версии</a>
+        </div>
+        <details class="howto"><summary>Как установить на Android</summary>
           <ol>
             <li>Открой эту страницу на телефоне и нажми «Скачать для Android».</li>
             <li>Открой скачанный файл AndreosPlay.apk.</li>
@@ -413,8 +420,14 @@
             <li>Нажми «Установить», и игры уже на твоём телефоне.</li>
           </ol>
         </details>
-        <div><span class="tag">бесплатно · Android 8 и новее · 10 МБ</span></div>
-        <p class="soon" style="margin-top:12px;font-size:15px">Пока приложение есть только для Android. Версия для iOS уже в работе, а до её выхода все игры открываются на iPhone и iPad прямо в браузере.</p>
+        <details class="howto"><summary>Как добавить на экран «Домой» на iPhone</summary>
+          <ol>
+            <li>Открой Andreos Play в Safari кнопкой «Открыть на iPhone».</li>
+            <li>В меню Safari нажми «Поделиться», затем «На экран „Домой“».</li>
+            <li>Если есть переключатель «Открыть как веб-приложение», включи его и нажми «Добавить». Значок Andreos Play появится на экране «Домой».</li>
+          </ol>
+        </details>
+        <div><span class="tag">бесплатно · Android 8 и новее · iPhone и iPad через Safari</span></div>
       </div>
     </div>
   </section>
@@ -500,7 +513,7 @@
       <div class="txt reveal">
         <div class="num">если нравится</div>
         <h2>Поддержи новые игры</h2>
-        <p>Все мои игры бесплатные и без рекламы. Если они подарили тебе пару приятных минут, поддержи проект — так следующая игра и версия Andreos Play для iOS выйдут быстрее.</p>
+        <p>Все мои игры бесплатные и без рекламы. Если они подарили тебе пару приятных минут, поддержи проект — так у меня будет больше времени на новые игры и обновления Andreos Play.</p>
         <div class="amounts" aria-hidden="true"><span>100 ₽</span><span>300 ₽</span><span>500 ₽</span><span>любая сумма</span></div>
         <div class="support">
           <a class="btn" data-track="donate" href="https://pay.cloudtips.ru/p/b2d51fa6" target="_blank" rel="noopener" style="margin-top:0">Поддержать проект</a>
